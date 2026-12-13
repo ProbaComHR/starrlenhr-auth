@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "site": "starrlenhr",
+    "public": "public",
+    "redirects": [
+      { "source": "/", "destination": "https://www.starrlen.com/", "type": 301 }
+    ]
+  }
+}
